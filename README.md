@@ -55,5 +55,7 @@ swift test -Xswiftc -warnings-as-errors
 
 ## License
 
-No license has been selected yet. This extracted implementation contains no
-source from the retired Julia embedding experiment or from Julia itself.
+JuliaCore is available under the MIT License. See [LICENSE](LICENSE).
+
+This extracted implementation contains no source from the retired Julia
+embedding experiment or from Julia itself.
